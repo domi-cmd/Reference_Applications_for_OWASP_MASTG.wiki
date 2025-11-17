@@ -18,7 +18,7 @@ C:\Users\Domi>adb pull /data/app/~~JwJM_JZXJ90cqDgrGV4mwA==/com.dkronig.maswe_st
 /data/app/~~JwJM_JZXJ90cqDgrGV4mwA==/com.dkronig.maswe_sto...e pulled, 0 skipped. 117.1 MB/s (23268200 bytes in 0.190s)
 ```
 
-# 4. Decompiling the apk
+# 3. Decompiling the apk
 You can then decompile the apk by running:
 ```shell
 C:\Program Files\jadx_gui>jadx-gui-1.5.3.exe "C:\Users\Domi\my_app.apk"
