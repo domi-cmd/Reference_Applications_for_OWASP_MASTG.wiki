@@ -1,5 +1,5 @@
 To inspect the backup, one can change the backup transporter from cloud to local, run a backup and extract its files as follows:
-# 1. Switch to local backup instead of cloud backup
+# 1. Switch to local instead of cloud backup
 Run in terminal (with adb installed):
 
 ```bash
@@ -13,14 +13,15 @@ Run in terminal:
 adb shell bmgr transport com.google.android.gms/.backup.BackupTransportService
 ```
 
-# 2. To create backup:
-Run in terminal:
+# 2. Create the backup
+To do so, run in a terminal:
 
 ```bash
 adb backup com.dkronig.maswe_storage -f myapp_backup.ab 
 ```
 
-# 3. unpack into a .tar file:
+# 3. Unpacking the backup
+The backup will be stored in an unreadable .ab file. To unpack this into a .tar file:
 (get extractor from here: https://github.com/nelenkov/android-backup-extractor/releases/tag/latest)
 Run in terminal:
 
@@ -35,8 +36,8 @@ Output:
 6656 bytes written to myapp_backup.tar.
 ```
 
-# 4. check the contents of the jar file:
-Run in terminal:
+# 4. Extracting backup contents
+To check the contents of the jar file, you can run in a terminal:
 
 ```bash
 tar -tvf myapp_backup.tar
@@ -52,5 +53,6 @@ drwx------  0 10225  10225       0 Nov 05 11:20 apps/com.dkronig.maswe_storage/r
 -rw-rw----  0 10225  10225     161 Nov 05 12:37 apps/com.dkronig.maswe_storage/sp/my_app_prefs.xml  
 ```
 
-# 5. unzip backup to actually view the contents of the file
+# 5. Unzip backup
+Last step is to unzip the backup as to actually view the contents of the file
 (get 7zip here: https://www.7-zip.org/)
