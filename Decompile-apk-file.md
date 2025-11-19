@@ -5,7 +5,7 @@ Since the secret key is hardcoded, anyone with the apk can decompile it as to vi
 https://github.com/skylot/jadx/releases/tag/v1.5.3
 ```
 
-# 2. Get apk filepath
+# 2. Get the apk
 Get the .apk filepath of the installed app by using
 ```shell
 C:\Users\Domi>adb shell pm path com.dkronig.maswe_storage
